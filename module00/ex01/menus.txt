@@ -1,0 +1,112 @@
+
+FOOD SPOTTED IN THE FRIDGE
+
+Dairy products:
+- Skyr yogurt
+- St Môret cream cheese
+- Other yogurt pots
+- Milk
+- Almond milk
+
+Fruits:
+- Strawberries
+- Grapes
+- Apples
+- Oranges
+- Lemons
+- Pineapple
+
+Vegetables:
+- Lettuce
+- Leafy salad greens
+- Carrots
+- Red bell pepper
+- Green bell pepper
+- Cherry tomatoes
+
+Protein:
+- Eggs
+- Sliced ham or deli meat
+
+Cheese:
+- Sliced cheese
+- Cream cheese
+- Other soft cheese
+
+Condiments and sauces:
+- Tomato ketchup
+- Mustard
+- Mayonnaise
+- Pickles
+- Olives
+- Preserved vegetables
+
+Drinks:
+- Orange juice
+- Coca-Cola
+- Sparkling water
+- Still water
+
+Prepared foods:
+- Prepared salads
+- Mixed vegetables (exact contents unclear)
+
+
+DINNERS FOR THE NEXT 5 DAYS
+
+| Day | Dish | People | Fridge items used | Preparation time |
+|-------|------|--------|-------------------|------------------|
+| Day 1 | Vegetable and egg fried rice | 4 | Carrots, red and green peppers, eggs | 25 min |
+| Day 2 | Creamy chicken and cherry tomato pasta | 4 | Cherry tomatoes, cream cheese, leafy greens | 30 min |
+| Day 3 | Mild chicken fajita wraps with fresh salad (nut-free) | 5 | Red and green peppers, lettuce, tomatoes, yogurt, lemon | 25 min |
+| Day 4 | Cheese and vegetable omelettes with potato salad | 4 | Eggs, sliced cheese, carrots, lettuce, cherry tomatoes | 25 min |
+| Day 5 | Creamy ham and vegetable pasta | 4 | Sliced ham, cream cheese, cherry tomatoes, carrots, salad greens | 25 min |
+
+
+SHOPPING LIST
+
+Aisle: Meat and poultry
+
+| Item | Estimated price (€) |
+|------|---------------------|
+| Chicken breast | €10.50 |
+| Sliced ham | €2.00 |
+
+Aisle: Dry goods and pasta
+
+| Item | Estimated price (€) |
+|------|---------------------|
+| Rice | €1.80 |
+| Pasta | €1.80 |
+| Flour tortillas | €2.00 |
+
+Aisle: Fruit and vegetables
+
+| Item | Estimated price (€) |
+|------|---------------------|
+| Potatoes | €1.80 |
+| Onions | €1.50 |
+| Garlic | €0.60 |
+
+Aisle: Dairy and eggs
+
+| Item | Estimated price (€) |
+|------|---------------------|
+| Eggs | €3.50 |
+| Natural yogurt | €1.50 |
+| Grated cheese | €2.50 |
+
+Aisle: Frozen foods
+
+| Item | Estimated price (€) |
+|------|---------------------|
+| Frozen peas | €1.50 |
+
+Aisle: Herbs, spices and seasonings
+
+| Item | Estimated price (€) |
+|------|---------------------|
+| Mild paprika | €1.20 |
+| Vegetable stock cubes | €1.00 |
+
+Total: €27.20
